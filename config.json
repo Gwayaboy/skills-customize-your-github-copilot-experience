@@ -58,6 +58,13 @@
           "type": "csv"
         }
       ]
+    },
+    {
+      "id": "building-rest-apis-with-fastapi",
+      "title": "Building REST APIs with FastAPI",
+      "description": "Build a task-tracker REST API with FastAPI, Pydantic validation, CRUD endpoints, and HTTP status codes.",
+      "path": "assignments/building-rest-apis-with-fastapi",
+      "dueDate": "2026-12-25"
     }
   ]
 }
