@@ -65,6 +65,20 @@
       "description": "Build a task-tracker REST API with FastAPI, Pydantic validation, CRUD endpoints, and HTTP status codes.",
       "path": "assignments/building-rest-apis-with-fastapi",
       "dueDate": "2026-12-25"
+    },
+    {
+      "id": "persistent-task-tracker-with-sqlite",
+      "title": "Persistent Task Tracker with SQLite",
+      "description": "Extend the FastAPI task tracker with local SQLite persistence in an intermediate 30–45 minute lesson using built-in sqlite3.",
+      "path": "assignments/persistent-task-tracker-with-sqlite",
+      "dueDate": "2026-12-25",
+      "attachments": [
+        {
+          "name": "SQLite Setup Scaffold",
+          "file": "database.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
